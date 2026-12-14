@@ -1,6 +1,19 @@
 24/09/2026
 # Ch 1 : Fundamentals of Testing:
+Test Objective:
+-
 <pre>
+    |_ Evaluating work products such as requirements, user stories, designs, and code
+    |_ Triggering failures and finding defects
+    |_ Ensuring required coverage of a test object
+    |_ Reducing the level of risk of inadequate software quality
+    |_ Verifying whether specified requirements have been fulfilled
+    |_ Verifying that a test object complies with contractual, legal, and regulatory requirements
+    |_ Providing information to stakeholders to allow them to make informed decisions
+    |_ Building confidence in the quality of the test object
+    |_ Validating whether the test object is complete and works as expected by the stakeholders
+<pre>
+    
 Testing is a major from of QC(Quality control), other methods of QC is (model checking and proof of correctness), simulation and prototyping.
 QC is Product Oriented, corrective approach.  ---> detect Defects and failure.            ---> is the product right?
 QA is process Oriented , preventive approach.  ---> improve process and prevent problem.    ---> is the process right?
@@ -27,8 +40,8 @@ Test Activities
                                       meet the objectives of testing.
    3) test analysis.             ---> “what to test?”
                                       |_ identify testable features and to define and prioritize associated test conditions
-                                      |_ related risks and risk levels
-                                      |_ The test basis and the test objects are also evaluated
+                                      |_ with related risks and risk levels
+                                      |_ The test basis and the test objects are also evaluated to identify defects they may contain
    5) test design                ---> “how to test?”
                                       |_ includes elaborating the test conditions into test cases and other testware (e.g., test charters).
                                       |_ involves the identification of coverage items, which serve as a guide to specify test case inputs.
@@ -49,7 +62,7 @@ Test Activities
    9) test completion            ---> activities usually occur at project milestones (e.g., release, end of iteration, test level completion)
                                       |_ for any unresolved defects, change requests or product backlog items created.
                                       |_ Any testware that may be useful in the future is identified
-                                      |_ The test activities are analyzed to identify lessons learned and improvements for future iterations, releases, or projects
+                                      |_ The test activities are analyzed to identify lessons learned and improvements for future iterations,                                                  releases, or projects
                                       |_ A test completion report is created and communicated to the stakeholders.
 </pre>
 Testing is based on Context:
@@ -95,7 +108,7 @@ Roles in Testing
 Two Roles : 1) test management role 2) testing role
 . Test management Role:
      |_ The test management role takes overall responsibility for the test process, test team and leadership of the test activities.
-     |_ activity include --> test planning, test monitoring and control and test completion.
+     |_ activity include --> test planning, test monitoring and control, and test completion.
 . Testing Role :
      |_ The testing role takes overall responsibility for the engineering (technical) aspect of testing.
      |_activities include --->  test analysis, test design, test implementation and test execution.
@@ -120,7 +133,11 @@ Generic Skills Required for Testing:
     representatives)
 Whole Team Approach:
     In the whole-team approach any team member with the necessary knowledge and skills can perform any
-    task, and everyone is responsible for quality.
+    task, and everyone is responsible for quality.Team member share the work space
+    Testers work closely with other team members
+    |_ with business representatives --> help them create suitable acceptance tests
+    |_ with developers. --> both agree on the test strategy and decide on test automation approaches
+    |_ other team members  --> transfer testing knowledge
 Independence of Testing:
     |_ Work products can be tested by their author (no independence),
     |_by the author's peers from the same team (some independence),
