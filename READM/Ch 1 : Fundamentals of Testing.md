@@ -12,6 +12,7 @@ Test Objective:
     |_ Providing information to stakeholders to allow them to make informed decisions
     |_ Building confidence in the quality of the test object
     |_ Validating whether the test object is complete and works as expected by the stakeholders
+</pre>
 <pre>
     
 Testing is a major from of QC(Quality control), other methods of QC is (model checking and proof of correctness), simulation and prototyping.
