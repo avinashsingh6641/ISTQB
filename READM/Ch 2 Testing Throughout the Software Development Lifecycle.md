@@ -118,6 +118,15 @@ Test Levels and Test Types
         focuses on testing the interfaces and interactions between components.
         Component integration testing is heavily dependent on the integration strategy approaches
         like bottom-up, top-down or big-bang.
+        top-down approach 
+            |_ start with higher level components , integrate gradually to lower level component as component being developed 
+                ,anytime lower level component is not developed stubs is use to return dummmy or hardcoded data to work on
+        bottom-up 
+            |_ starts with lower level components , integrate gradually to upper level component as component being developed ,anytime
+                higher level component is not developed driver is use to return dummy data
+        big-bang 
+            |_ all componebt developed first , then all integrated at once , no stub no driver , early testing done after
+                integration of all components
   
      • System testing :
         focuses on the overall behavior and capabilities of an entire system or product,
