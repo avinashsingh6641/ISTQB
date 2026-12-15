@@ -49,14 +49,22 @@ Testing as a Driver for Software Development
     • Directs the coding through test cases (instead of extensive software design)
     • Tests are written first, then the code is written to satisfy the tests, and then the tests and code are
       refactored
+    . scope --> unit level , main focus --> code correctness , who collaborate --> primarily developer
+        (it check the unit code or given function is passed or not , test are written first which initially fail,then development done 
+          to pass that test case)
   Acceptance Test-Driven Development (ATDD):
     • Derives tests from acceptance criteria as part of the system design process
     • Tests are written before the part of the application is developed to satisfy the tests
+    . scope --> feature/business acceptance , main focus --> acceptance criteria, who collaborate --> tester ,developer, business
+      (it check does my feature meet acceptance criteria)
   Behavior-Driven Development (BDD):
     • Expresses the desired behavior of an application with test cases written in a simple form of
       natural language, which is easy to understand by stakeholders – usually using the
       Given/When/Then format.
     • Test cases are then automatically translated into executable tests
+        (it check do we understand the expected behaviour all the other positive and negetive scenerio and 
+    . scope --> business behaviour , main focus --> expected behaviour , who collaborate --> tester, developer, business
+          how system will behave if that condition is occur , basically all positive nad negetive case)
 </pre>
 DevOps and Testing
 -
