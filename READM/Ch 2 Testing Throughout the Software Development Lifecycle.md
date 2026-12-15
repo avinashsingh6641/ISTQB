@@ -200,6 +200,11 @@ Confirmation Testing and Regression Testing
       fix that has already been confirmation tested.
       regression testing is a strong candidate for automation.
       Automation of these tests should start early in the project.
+
+  Note :--
+    irrespective of how any time execution done 
+    previously failed testcase in next run , runs as conformation testing
+    previosuly passed testcase in next run , runs as regression testing
 </pre>
 Maintenance Testing
 -
