@@ -1,5 +1,5 @@
 # Ch 4 Test Analysis and Design
-
+<pre>
 Test techniques support the tester in
     |_ test analysis (what to test)
     |_ test design (how to test)
@@ -26,7 +26,7 @@ Test Techniques
         the black-box and white-box test techniques. 
         Hence, experience-based test techniques are complementary to the
         black-box and white-box test techniques.
-
+</pre>
 Black-Box Test Techniques
 -
 <pre>
