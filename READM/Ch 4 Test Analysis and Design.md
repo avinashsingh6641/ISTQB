@@ -174,14 +174,12 @@ Black-Box Test Techniques
     Give free delivery if:
       Customer is a premium member, AND   
       Order amount is ₹500 or more.
-    We can create a decision table:
-    <pre>   
+    We can create a decision table: 
       Conditions / Rules  |  Rule 1 | Rule 2   |Rule 3   |	Rule 4
       --------------------------------------------------------------
       Premium member?	  |   T	     | T	   | F	     | F
       Order ≥ ₹500?	      |   T	     | F	   | T	     | F
       Free delivery       |   X      |         |         | 
-     </pre>
     Now we have 4 possible combinations.
     So we can create at least one test case for each feasible rule.
 
@@ -418,6 +416,19 @@ White-Box Test Techniques
         But even 100% Branch Coverage is NOT enough
             Even if you achieve 100% branch coverage, you may still miss defects
             that require a specific path through the code.
+
+        branch coverage =  each values must be exercised once e.g 
+                            if two conditional and each will contain 2 values 
+                            test    c1            c2
+                            tc1     T             T
+                            tc2     F             F
+                note 
+                here for 2 conditon and 2 values possible values should be 2^2 four combination but , only this two case can 
+                give 100% branch coverage i.e each individual values combination
+                
+        path coverage = each combination of value
+                for 2 condition and 2 value ,all combination is 2^2 =4 
+                hence 4 case will ensure 100% path coverage
 
 </pre>
 <pre>
