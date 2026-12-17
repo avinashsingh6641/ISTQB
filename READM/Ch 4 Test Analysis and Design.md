@@ -175,12 +175,13 @@ Black-Box Test Techniques
       Customer is a premium member, AND   
       Order amount is ₹500 or more.
     We can create a decision table:
+    <pre>   
       Conditions / Rules  |  Rule 1 | Rule 2   |Rule 3   |	Rule 4
       --------------------------------------------------------------
       Premium member?	  |   T	     | T	   | F	     | F
       Order ≥ ₹500?	      |   T	     | F	   | T	     | F
       Free delivery       |   X      |         |         | 
-  
+     </pre>
     Now we have 4 possible combinations.
     So we can create at least one test case for each feasible rule.
 
