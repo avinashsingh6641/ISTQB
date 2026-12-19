@@ -149,3 +149,11 @@ Independence of Testing:
          |_ test team performing system and system integration testing,
          |_ and business representatives performing acceptance testing.
 </pre>
+Traceability
+-
+<pre>
+    requirements -> testcase : check whether every requirement have test coverage
+    requirement  -> test results : measuring test progress against business goal
+    risk         -> testcase  : checker whether imp risk are coverd by testcase
+    risk.        -> test results : access remaining (residual) risk
+</pre>
