@@ -30,7 +30,7 @@ Testing Priciples:
   4. Defects cluster together.
   5. Tests wear out.  (Pesticide paradox)
   6. Testing is context dependent.
-  7. Absence-of-defects fallacy.
+  7. Absence-of-defects fallacy.  (even if there is less or no defects , software failed to meet user needs and expectations)
 
 Test Activities
 --
