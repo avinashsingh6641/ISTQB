@@ -136,6 +136,7 @@ Example: code review, requirement review, static analysis           |	  Example:
 </pre>
 Typical defects that are easier and/or cheaper to find through static testing include:
 -
+<pre>
   • Defects in requirements (e.g., inconsistencies, ambiguities, contradictions, omissions,
       inaccuracies, duplications)
   • Design defects (e.g., inefficient database structures, poor modularization)
@@ -145,7 +146,7 @@ Typical defects that are easier and/or cheaper to find through static testing in
   • Incorrect interface specifications (e.g., mismatched number, type or order of parameters)
   • Specific types of security vulnerabilities (e.g., buffer overflows)
   • Gaps or inaccuracies in test basis coverage (e.g., missing tests for an acceptance criterion)
-  
+</pre>
   How defects are found
   -
   <pre>
